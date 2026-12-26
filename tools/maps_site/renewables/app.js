@@ -639,7 +639,7 @@ function renderStatus(caps) {
     ul.append(li);
   };
   const hour = state.gen.hours[state.hour];
-  const eiaHas = !state.gen.eia_until || hour <= state.gen.eia_until;
+  const eiaHas = !!state.gen.eia_until && hour <= state.gen.eia_until;  // null: no EIA hours at all
   chip(eiaHas, eiaHas ? "EIA-930" : "EIA-930 · pending",
     eiaHas ? "EIA-930's hourly data covers this hour" : "EIA-930 hasn't published this hour; its regions show grey");
   const { now, behind } = liveFeedsNow();
