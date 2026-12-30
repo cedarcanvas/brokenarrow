@@ -141,10 +141,19 @@ button { font: inherit; cursor: pointer; }
 .rm-bar nav { display: flex; flex-wrap: wrap; gap: 4px 16px; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .rm-bar { background: #0d0b09; } }
 :root[data-theme="dark"] .rm-bar { background: #0d0b09; }
+/* prints from the studio */
+.rm-picks { margin-top: 32px; }
+.rm-picks > h2 { font: 700 18px/1.25 "Libre Baskerville", Georgia, serif; text-transform: none; letter-spacing: 0; color: inherit; margin: 0 0 12px; }
+.rm-picks .row { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 16px; }
+.rm-picks a { display: block; color: inherit; text-decoration: none; }
+.rm-picks img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; background: rgba(128, 120, 105, .16); border-radius: 6px; padding: 10px; box-sizing: border-box; }
+.rm-picks b { display: block; margin-top: 8px; font-size: 15px; line-height: 1.3; }
+.rm-picks span { display: block; font-size: 13px; line-height: 1.4; opacity: .8; }
+.rm-picks a:hover b, .rm-picks a:focus-visible b { text-decoration: underline; }
 </style>
 </head>
 <body>
-<div class="rm-bar"><a href="../">&larr; All interactive maps</a><nav aria-label="Ridgeline Maps"><a href="https://ridgelinemaps.com/store">Shop map prints</a><a href="https://ridgelinemaps.com/custom-maps">Custom maps</a><a href="https://ridgelinemaps.com">ridgelinemaps.com</a></nav></div>
+<div class="rm-bar"><a href="../">&larr; All interactive maps</a><nav aria-label="Ridgeline Maps"><a href="https://ridgelinemaps.com/store?utm_source=maps.ridgelinemaps.com&amp;utm_medium=referral&amp;utm_campaign=western-trees&amp;utm_content=header-shop">Shop map prints</a><a href="https://ridgelinemaps.com/custom-maps?utm_source=maps.ridgelinemaps.com&amp;utm_medium=referral&amp;utm_campaign=western-trees&amp;utm_content=header-commission">Custom maps</a><a href="https://ridgelinemaps.com/?utm_source=maps.ridgelinemaps.com&amp;utm_medium=referral&amp;utm_campaign=western-trees&amp;utm_content=header-home">ridgelinemaps.com</a></nav></div>
 
 <div class="wrap">
   <header>
@@ -205,14 +214,25 @@ button { font: inherit; cursor: pointer; }
     <p>Canopy change: Hansen et al. 2013, <i>Science</i> 342; Global Forest Change 2000–2024 v1.12, University of Maryland / Google, CC BY 4.0. Forest is canopy cover of 30% or more in 2000; loss is stand-replacing loss of that canopy, from fire, logging, insects, wind or disease, summed to the 3.5 km grid. Ranges: E. L. Little Jr., <i>Atlas of United States Trees</i> (USDA Forest Service, 1971–1977), digitized by the USGS; the Rocky Mountain bristlecone is clipped to its range east of the Great Basin. They show where each tree grows, not present forest cover. Base map: Natural Earth. Lambert conformal conic projection, 3.5 km grid. © 2026 Ridgeline Maps.</p>
   </section>
 
+  <section class="rm-picks" aria-label="Map prints from Ridgeline Maps">
+    <h2>Prints from the studio</h2>
+    <div class="row">
+      <a href="https://ridgelinemaps.com/store/p/american-west-snow-stacks-map?utm_source=maps.ridgelinemaps.com&amp;utm_medium=referral&amp;utm_campaign=western-trees&amp;utm_content=print-american-west-snow-stacks-map"><img src="https://images.squarespace-cdn.com/content/v1/55f1f736e4b08cb02e09a24f/05bedf30-51d4-42bd-a18a-53254b320255/american-west-listing-full.jpg?format=500w" alt="The American West Snow Stacks map print" loading="lazy" width="500" height="375" onerror="this.remove()"><b>The American West Snow Stacks</b><span>A snow map of the mountain West.</span><span>from $49</span></a>
+      <a href="https://ridgelinemaps.com/store/p/colorado-fourteeners-map?utm_source=maps.ridgelinemaps.com&amp;utm_medium=referral&amp;utm_campaign=western-trees&amp;utm_content=print-colorado-fourteeners-map"><img src="https://images.squarespace-cdn.com/content/v1/55f1f736e4b08cb02e09a24f/b0a59940-88db-41c3-9929-250bd2c9af1b/co14-full.jpg?format=500w" alt="Colorado: The Fourteeners map print" loading="lazy" width="500" height="375" onerror="this.remove()"><b>Colorado: The Fourteeners</b><span>All 58 of Colorado's 14,000-foot peaks.</span><span>from $45</span></a>
+      <a href="https://ridgelinemaps.com/store/p/null-outlet-closed-basins-map?utm_source=maps.ridgelinemaps.com&amp;utm_medium=referral&amp;utm_campaign=western-trees&amp;utm_content=print-null-outlet-closed-basins-map"><img src="https://images.squarespace-cdn.com/content/v1/55f1f736e4b08cb02e09a24f/dd7f4e53-762c-4e20-a2a6-d1df1a9cdb8a/null-outlet-bordered-full.jpg?format=500w" alt="Null Outlet map print" loading="lazy" width="500" height="375" onerror="this.remove()"><b>Null Outlet</b><span>Closed basins of the American West, where rivers never reach the sea.</span><span>from $39</span></a>
+    </div>
+  </section>
+
+
   <section class="promo" aria-label="Prints and custom maps">
     <div>
       <h2>Need a map like this?</h2>
       <p>Ridgeline Maps makes custom maps of forests, fires, trails and the places you care about, for print, web and video.</p>
     </div>
     <div class="links">
-      <a class="buy" href="https://ridgelinemaps.com/custom-maps">Commission a custom map</a>
-      <a href="https://ridgelinemaps.com/store">Shop map prints</a>
+      <a class="buy" href="https://ridgelinemaps.com/custom-maps?utm_source=maps.ridgelinemaps.com&amp;utm_medium=referral&amp;utm_campaign=western-trees&amp;utm_content=promo-commission">Commission a custom map</a>
+      <a href="https://ridgelinemaps.com/store?utm_source=maps.ridgelinemaps.com&amp;utm_medium=referral&amp;utm_campaign=western-trees&amp;utm_content=promo-shop">Shop map prints</a>
+      <a href="https://ridgelinemaps.com/?utm_source=maps.ridgelinemaps.com&amp;utm_medium=referral&amp;utm_campaign=western-trees&amp;utm_content=promo-email#block-yui_3_17_2_1_1790861482006_5440">Get new maps by email</a>
     </div>
   </section>
 </div>
