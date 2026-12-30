@@ -134,6 +134,15 @@ video, .spread img { display: block; width: 100%; height: auto; border-radius: 6
 .buy { background: #F0C030; color: #1a1a1a; font-weight: 600; text-decoration: none; padding: 9px 16px; border-radius: 6px; }
 .buy:hover, .buy:focus-visible { filter: brightness(0.95); text-decoration: underline; }
 
+.print { margin-top: 24px; padding: 20px 22px; border-radius: 6px; background: var(--surface); border: 1px solid var(--rule);
+  display: grid; grid-template-columns: minmax(0, 260px) minmax(0, 1fr); gap: 16px 28px; align-items: center; }
+.print > div:only-child { grid-column: 1 / -1; }
+.print img { display: block; width: 100%; height: auto; border-radius: 4px; }
+.print h2 { font: 700 22px/1.2 var(--serif); margin: 0 0 6px; }
+.print p { margin: 0 0 16px; color: var(--muted); max-width: 60ch; }
+.print .buy { display: inline-block; }
+@media (max-width: 560px) { .print { grid-template-columns: minmax(0, 1fr); } }
+
 /* shared Ridgeline Maps bar */
 .rm-bar {
   display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 6px 16px;
@@ -149,7 +158,7 @@ video, .spread img { display: block; width: 100%; height: auto; border-radius: 6
 </style>
 </head>
 <body>
-<div class="rm-bar"><a href="../">&larr; All interactive maps</a><nav aria-label="Ridgeline Maps"><a href="https://ridgelinemaps.com/store">Shop map prints</a><a href="https://ridgelinemaps.com/custom-maps">Custom maps</a><a href="https://ridgelinemaps.com">ridgelinemaps.com</a></nav></div>
+<div class="rm-bar"><a href="../">&larr; All interactive maps</a><nav aria-label="Ridgeline Maps"><a href="https://ridgelinemaps.com/store?utm_source=maps.ridgelinemaps.com&amp;utm_medium=referral&amp;utm_campaign=east-troublesome&amp;utm_content=header-shop">Shop map prints</a><a href="https://ridgelinemaps.com/custom-maps?utm_source=maps.ridgelinemaps.com&amp;utm_medium=referral&amp;utm_campaign=east-troublesome&amp;utm_content=header-commission">Custom maps</a><a href="https://ridgelinemaps.com/?utm_source=maps.ridgelinemaps.com&amp;utm_medium=referral&amp;utm_campaign=east-troublesome&amp;utm_content=header-home">ridgelinemaps.com</a></nav></div>
 
 <div class="wrap">
   <header>
@@ -218,6 +227,15 @@ video, .spread img { display: block; width: 100%; height: auto; border-radius: 6
     </div>
   </div>
 
+  <section class="print" aria-label="Framed print of this map">
+    <a class="shot" href="https://ridgelinemaps.com/store/p/east-troublesome-fire-eight-hours-87000-acres-framed-24x36-print?utm_source=maps.ridgelinemaps.com&amp;utm_medium=referral&amp;utm_campaign=east-troublesome&amp;utm_content=print-image"><img src="https://images.squarespace-cdn.com/content/v1/55f1f736e4b08cb02e09a24f/d0abe140-76cf-41d6-9879-ac49ed8011d2/ETF_framed_mockup_v2.jpg?format=750w" alt="East Troublesome Fire map in a black frame" loading="lazy" width="750" height="541" onerror="this.parentNode.remove()"></a>
+    <div>
+      <h2>Own this fire map as a framed print</h2>
+      <p>The day-by-day spread of the fire on a 24 &times; 36 inch print, framed in black and ready to hang. $249, with free US shipping.</p>
+      <a class="buy" href="https://ridgelinemaps.com/store/p/east-troublesome-fire-eight-hours-87000-acres-framed-24x36-print?utm_source=maps.ridgelinemaps.com&amp;utm_medium=referral&amp;utm_campaign=east-troublesome&amp;utm_content=print-button">Get the framed print</a>
+    </div>
+  </section>
+
   <section class="more">
     <div>
       <h2>The animation</h2>
@@ -246,8 +264,9 @@ video, .spread img { display: block; width: 100%; height: auto; border-radius: 6
       <p>Ridgeline Maps makes custom maps of fires, avalanches, trails and the places you care about, for print, web and video.</p>
     </div>
     <div class="links">
-      <a class="buy" href="https://ridgelinemaps.com/custom-maps">Commission a custom map</a>
-      <a href="https://ridgelinemaps.com/store">Shop map prints</a>
+      <a class="buy" href="https://ridgelinemaps.com/custom-maps?utm_source=maps.ridgelinemaps.com&amp;utm_medium=referral&amp;utm_campaign=east-troublesome&amp;utm_content=promo-commission">Commission a custom map</a>
+      <a href="https://ridgelinemaps.com/store?utm_source=maps.ridgelinemaps.com&amp;utm_medium=referral&amp;utm_campaign=east-troublesome&amp;utm_content=promo-shop">Shop map prints</a>
+      <a href="https://ridgelinemaps.com/?utm_source=maps.ridgelinemaps.com&amp;utm_medium=referral&amp;utm_campaign=east-troublesome&amp;utm_content=promo-email#block-yui_3_17_2_1_1790861482006_5440">Get new maps by email</a>
     </div>
   </section>
 </div>

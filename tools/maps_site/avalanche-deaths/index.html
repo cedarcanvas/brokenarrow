@@ -314,10 +314,19 @@ table.log { width: 100%; min-width: 660px; border-collapse: collapse; font-size:
 .buy { background: #F0C030; color: #1a1a1a; font-weight: 600; text-decoration: none; padding: 9px 16px; border-radius: 6px; }
 .buy:hover, .buy:focus-visible { filter: brightness(.95); text-decoration: underline; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+/* prints from the studio */
+.rm-picks { margin-top: 32px; }
+.rm-picks > h2 { font: 700 18px/1.25 "Libre Baskerville", Georgia, serif; text-transform: none; letter-spacing: 0; color: inherit; margin: 0 0 12px; }
+.rm-picks .row { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 16px; }
+.rm-picks a { display: block; color: inherit; text-decoration: none; }
+.rm-picks img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; background: rgba(128, 120, 105, .16); border-radius: 6px; padding: 10px; box-sizing: border-box; }
+.rm-picks b { display: block; margin-top: 8px; font-size: 15px; line-height: 1.3; }
+.rm-picks span { display: block; font-size: 13px; line-height: 1.4; opacity: .8; }
+.rm-picks a:hover b, .rm-picks a:focus-visible b { text-decoration: underline; }
 </style>
 </head>
 <body>
-<div class="rm-bar"><a href="../">&larr; All interactive maps</a><nav aria-label="Ridgeline Maps"><a href="https://ridgelinemaps.com/store">Shop map prints</a><a href="https://ridgelinemaps.com/custom-maps">Custom maps</a><a href="https://ridgelinemaps.com">ridgelinemaps.com</a></nav></div>
+<div class="rm-bar"><a href="../">&larr; All interactive maps</a><nav aria-label="Ridgeline Maps"><a href="https://ridgelinemaps.com/store?utm_source=maps.ridgelinemaps.com&amp;utm_medium=referral&amp;utm_campaign=avalanche-deaths&amp;utm_content=header-shop">Shop map prints</a><a href="https://ridgelinemaps.com/custom-maps?utm_source=maps.ridgelinemaps.com&amp;utm_medium=referral&amp;utm_campaign=avalanche-deaths&amp;utm_content=header-commission">Custom maps</a><a href="https://ridgelinemaps.com/?utm_source=maps.ridgelinemaps.com&amp;utm_medium=referral&amp;utm_campaign=avalanche-deaths&amp;utm_content=header-home">ridgelinemaps.com</a></nav></div>
 
 <main class="wrap">
   <header class="top">
@@ -457,14 +466,25 @@ table.log { width: 100%; min-width: 660px; border-collapse: collapse; font-size:
     </div>
   </footer>
 
+  <section class="rm-picks" aria-label="Map prints from Ridgeline Maps">
+    <h2>Prints from the studio</h2>
+    <div class="row">
+      <a href="https://ridgelinemaps.com/store/p/vail-mountain-hachure-map?utm_source=maps.ridgelinemaps.com&amp;utm_medium=referral&amp;utm_campaign=avalanche-deaths&amp;utm_content=print-vail-mountain-hachure-map"><img src="https://images.squarespace-cdn.com/content/v1/55f1f736e4b08cb02e09a24f/d6adc7d1-fa6b-43d7-bcde-a752bb98e9d5/vail-hachures-36x24-listing-full.jpg?format=500w" alt="Vail Mountain map print" loading="lazy" width="500" height="375" onerror="this.remove()"><b>Vail Mountain</b><span>The front side, Back Bowls and Blue Sky Basin.</span><span>from $99</span></a>
+      <a href="https://ridgelinemaps.com/store/p/breckenridge-hachure-map?utm_source=maps.ridgelinemaps.com&amp;utm_medium=referral&amp;utm_campaign=avalanche-deaths&amp;utm_content=print-breckenridge-hachure-map"><img src="https://images.squarespace-cdn.com/content/v1/55f1f736e4b08cb02e09a24f/60e501d1-1132-4ea1-a3ea-023ddcadffb4/breckenridge-hachures-24x36-listing-full.jpg?format=500w" alt="Breckenridge map print" loading="lazy" width="500" height="375" onerror="this.remove()"><b>Breckenridge</b><span>Peaks 6 through 10 above the town, in hachures.</span><span>from $99</span></a>
+      <a href="https://ridgelinemaps.com/store/p/taos-ski-valley-hachure-map?utm_source=maps.ridgelinemaps.com&amp;utm_medium=referral&amp;utm_campaign=avalanche-deaths&amp;utm_content=print-taos-ski-valley-hachure-map"><img src="https://images.squarespace-cdn.com/content/v1/55f1f736e4b08cb02e09a24f/ac3c3af4-1905-46ef-96d9-ee5f64cb9e41/taos-hachures-24x36-listing-full.jpg?format=500w" alt="Taos Ski Valley map print" loading="lazy" width="500" height="375" onerror="this.remove()"><b>Taos Ski Valley</b><span>The chutes and ridges below Kachina Peak.</span><span>from $99</span></a>
+    </div>
+  </section>
+
+
   <section class="promo" aria-label="Prints and custom maps">
     <div>
       <h2>Need a map like this?</h2>
       <p>Ridgeline Maps makes custom maps of fires, avalanches, trails and the places you care about, for print, web and video.</p>
     </div>
     <div class="links">
-      <a class="buy" href="https://ridgelinemaps.com/custom-maps">Commission a custom map</a>
-      <a href="https://ridgelinemaps.com/store">Shop map prints</a>
+      <a class="buy" href="https://ridgelinemaps.com/custom-maps?utm_source=maps.ridgelinemaps.com&amp;utm_medium=referral&amp;utm_campaign=avalanche-deaths&amp;utm_content=promo-commission">Commission a custom map</a>
+      <a href="https://ridgelinemaps.com/store?utm_source=maps.ridgelinemaps.com&amp;utm_medium=referral&amp;utm_campaign=avalanche-deaths&amp;utm_content=promo-shop">Shop map prints</a>
+      <a href="https://ridgelinemaps.com/?utm_source=maps.ridgelinemaps.com&amp;utm_medium=referral&amp;utm_campaign=avalanche-deaths&amp;utm_content=promo-email#block-yui_3_17_2_1_1790861482006_5440">Get new maps by email</a>
     </div>
   </section>
 </main>
