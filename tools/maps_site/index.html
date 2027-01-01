@@ -4,18 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Interactive Maps · Ridgeline Maps</title>
-<meta name="description" content="Interactive web maps by Ridgeline Maps: live renewable power across North America, the East Troublesome Fire, western trees, Great Lakes lighthouses and shipwrecks, US avalanche deaths, James Bond filming locations, USPS delivery days, and NHL hockey maps.">
+<meta name="description" content="Interactive web maps by Ridgeline Maps: live renewable power across North America, the East Troublesome Fire, western trees, Great Lakes lighthouses and shipwrecks, US avalanche deaths, James Bond filming locations, and NHL hockey maps.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:title" content="Interactive Maps · Ridgeline Maps">
 <meta property="og:description" content="Explorable maps from a cartography studio in Vail, Colorado.">
 <meta property="og:image" content="https://maps.ridgelinemaps.com/previews/great-lakes.jpg">
 <meta property="og:url" content="https://maps.ridgelinemaps.com/">
 <meta name="twitter:card" content="summary_large_image">
-<script>
-  // Old links to the delivery-days map (when it lived at the site root) carried
-  // the view in the address, e.g. "#pm/80302/fri/10001". Send them to /usps/.
-  if (/^#(fcm|ga|pm|mkt|per)(\/|$)/.test(location.hash)) location.replace("usps/" + location.hash);
-</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Libre+Franklin:wght@400;500;600;700&display=swap">
@@ -191,17 +186,6 @@
           <h2><a href="007-filming-atlas/">007 Filming Atlas</a></h2>
           <p>Where every Bond film was actually shot, from Jamaica in 1962 to the Faroe Islands in 2021: 108 real-world
             locations across 27 films. Pick a mission to trace its route.</p>
-          <div class="actions"><span class="open">Open the map &rarr;</span></div>
-        </div>
-      </article>
-    </li>
-    <li>
-      <article class="card">
-        <div class="thumb"><img src="previews/usps.jpg" alt="U.S. map shaded by how many days mail takes to arrive from Edwards, Colorado" width="800" height="450" loading="lazy"></div>
-        <div class="body">
-          <h2><a href="usps/">USPS Delivery Days</a></h2>
-          <p>Hover over any ZIP code to see how many days USPS takes to deliver letters and packages to
-            the rest of the country, how often it's on time, and where the mail plants are.</p>
           <div class="actions"><span class="open">Open the map &rarr;</span></div>
         </div>
       </article>
